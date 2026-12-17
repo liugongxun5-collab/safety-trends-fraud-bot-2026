@@ -13,7 +13,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 证据标注：<span class="t f">事实</span> 一手来源或多家可信来源一致 · <span class="t p">待核</span> 只有二手、厂商或社区来源 · <span class="t s">推测</span> 本报告的判断。厂商数据只说明趋势方向。方括号数字对应文末来源。本报告只用公开信息，不包含任何非公开或内部信息。</p>
 </blockquote>
 <h3>0. 一段话结论</h3>
-<p>2025–2026 年，fraud 与 bot 行业有三个结构性变化。<strong>第一，诈骗变成一个有上下游的产业。</strong> 东南亚强迫劳动园区负责“生产”，Telegram 担保市场和稳定币负责“清算”，代理 IP、SIM 和账号农场负责“分发”。美国 2025 年报告的网络犯罪损失约 209 亿美元，加密投资诈骗约 72 亿美元，是损失最大的一类 [1][2]。<strong>第二，执法从抓人转向打基础设施。</strong> 2025-10 太子集团一案中，美方提起史上最大的民事没收（127,271 BTC，起诉时约 150 亿美元）；2026 年制裁对象扩展到给园区拉网线的老挝电信商和看守园区的安保公司 [5][6][7]。<strong>第三，自动化流量的主体从脚本变成 AI agent。</strong> 厂商数据显示，打到登录页的 AI bot 请求在 2026 年上半年涨了约 8 倍，但能暂停可疑 agent 的企业只有约 12% [10][11]。对 Roblox 这样的 UGC 平台，风险最集中的位置<strong>已经从玩家账号移到了开发者账号、平台指标和账号转售市场</strong>。治理的抓手是三件事：会话绑定与关键操作再认证、按账号可信度给指标打折、agent 身份与权限管理 <span class="t s">推测</span>。</p>
+<p>2025–2026 年，fraud 与 bot 行业有三个结构性变化。<strong>第一，诈骗变成一个有上下游的产业。</strong> 东南亚强迫劳动园区负责“生产”，Telegram 担保市场和稳定币负责“清算”，代理 IP、SIM 和账号农场负责“分发”。美国 2025 年报告的网络犯罪损失约 209 亿美元，其中加密投资诈骗约 72 亿美元。投资诈骗大类共约 86.5 亿美元，居正式分类首位 [1]。<strong>第二，执法从抓人转向打基础设施。</strong> 2025-10 太子集团一案中，美方就已由美国政府控制的比特币提起 DOJ 当时规模最大的民事没收诉讼（127,271 BTC，起诉时约 150 亿美元）；2026 年制裁对象扩展到给园区拉网线的老挝电信商和看守园区的安保公司 [5][6][7]。<strong>第三，AI agent 正在进入登录等敏感环节。</strong> DataDome 客户站点 2026 年 6 月的 AI bot 登录页请求是 1 月的约 8.4 倍，流量中也可能有合法请求。Sumsub 受访企业中有 12% 能暂停 agent [10][11]。对 Roblox 这样的 UGC 平台，公开个案显示玩家账号和开发者资产均面临风险。治理的抓手是三件事：会话绑定与关键操作再认证、按账号可信度给指标打折、agent 身份与权限管理 <span class="t s">推测</span>。</p>
 <h3>1. 现状与威胁</h3>
 <h4>1.1 规模：损失在涨，统计只看到一部分</h4>
 <table>
@@ -28,17 +28,17 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <tr>
 <td>FBI IC3 2025 年网络犯罪报告损失</td>
 <td>约 208.8 亿美元，100.9 万件投诉（2024 年为 166 亿）</td>
-<td>[1] <span class="t f">事实</span>（多家媒体转述 IC3 报告，数字一致）</td>
+<td>[1] <span class="t f">事实</span>（FBI IC3 年报）</td>
 </tr>
 <tr>
 <td>其中加密投资诈骗</td>
-<td>约 72 亿美元，单项最大</td>
+<td>约 72 亿美元，属于损失约 86.5 亿美元的投资诈骗大类</td>
 <td>[1] <span class="t f">事实</span></td>
 </tr>
 <tr>
-<td>IC3 首次单列“AI 相关”投诉</td>
+<td>IC3 标记为“AI 相关”的投诉</td>
 <td>22,364 件，调整后损失 8.93 亿美元</td>
-<td>[1] <span class="t p">待核</span>（二手转述）</td>
+<td>[1] <span class="t f">事实</span>（FBI IC3 年报）</td>
 </tr>
 <tr>
 <td>FTC 2025 年消费者报告欺诈损失</td>
@@ -47,17 +47,17 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </tr>
 <tr>
 <td>Chainalysis：2025 年加密诈骗收入</td>
-<td>链上可追踪部分至少 140 亿美元，估计超过 170 亿；冒充类事件同比约 +1,400%</td>
-<td>[3] <span class="t p">待核</span>（厂商报告，经二手转述）</td>
+<td>链上可追踪部分至少 140 亿美元，预计可能超过 170 亿；冒充类链上流入同比约 +1,400%</td>
+<td>[3] <span class="t p">待核</span>（厂商 2026 年 1 月估算）</td>
 </tr>
 <tr>
-<td>UNODC 2026-07 评估：东亚和东南亚诈骗造成的 2025 年损失</td>
-<td>883 亿至 1,141 亿美元；园区里发现来自至少 80 个国家的人员</td>
-<td>[4] <span class="t p">待核</span>（AP 和 Decrypt 转述，未直接读到原文）</td>
+<td>UNODC 2026-07 评估：东亚、东南亚、澳大利亚和新西兰的 2025 年诈骗损失</td>
+<td>883 亿至 1,141 亿美元；园区里发现来自至少 80 个国家和地区的人员</td>
+<td>[4] <span class="t p">待核</span>（UNODC 新闻稿列出估算，完整报告方法仍待核）</td>
 </tr>
 </tbody>
 </table>
-<p><span class="t s">推测</span> 以上统计口径不同，不能相加。但方向一致：损失在涨，而且报告到官方的只是一小部分（FTC 自己估计 2024 年的真实欺诈成本可能接近 1,959 亿美元 [2]）。</p>
+<p><span class="t s">推测</span> 以上统计口径不同，不能相加。IC3 和 FTC 所收集的报告损失上升，漏报会影响对实际规模的估算（FTC 自己估计 2024 年的真实欺诈成本可能接近 1,959 亿美元 [2]）。</p>
 <h4>1.2 产业链：五个环节</h4>
 <pre><code>获客/触达            信任建立            收割                  清算/洗钱                 基础设施
 社媒/广告/游戏内 →   杀猪盘话术、冒充、 →  假投资平台、ATO、 →   稳定币 + Telegram 担保 →  代理IP/住宅代理、SIM农场、
@@ -66,7 +66,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <ul>
 <li><strong>生产端：强迫劳动园区。</strong> 美财政部 2026-12-15 披露，老挝电信商 Laos Mobile 从泰国一侧拉网线，接入缅甸 Tai Chang 1.0 园区，并提供代理服务，让园区里的人<strong>以美国 IP 注册美国社交媒体账号</strong>，再去诈骗美国人。柬埔寨的安保公司负责看守园区，防止被贩运的人逃跑 [6] <span class="t f">事实</span>。对平台而言，这条记录说明“IP 地理位置”这一信号已经被系统性伪造 <span class="t s">推测</span>。</li>
 <li><strong>清算端：担保市场。</strong> Telegram 于 2025-05 封禁了 Huione Guarantee 和 Xinbi Guarantee；FinCEN 于 2025-10 对 Huione 集团发布 311 条款最终规则，把它切出美元体系 [5][8]。此后交易量先流向 Tudou 担保，Tudou 据报 2026-01 停止运营，Xinbi 又回到 Telegram，日流入量大涨 [8] <span class="t p">待核</span>。<span class="t s">推测</span> 这类市场打掉一个就冒出下一个，执法可以抬高成本，但很难让它们消失。</li>
-<li><strong>分发端：代理、SIM 和账号。</strong> 美国特勤局 2025-09 在纽约周边查获 300 多台 SIM 服务器和约 10 万张 SIM 卡 [12] <span class="t f">事实</span>。官方定性是威胁通信和匿名通信，<strong>公开材料没有说它被用于批量注册账号</strong>，本报告不做这个推断。</li>
+<li><strong>分发端：代理、SIM 和账号。</strong> 美国特勤局 2025-09 在纽约周边查获 300 多台 SIM 服务器和约 10 万张 SIM 卡 [12] <span class="t f">事实</span>。该案公开披露的风险涉及通信干扰和匿名通信。</li>
 </ul>
 <h4>1.3 Bot 与 AI agent：从脚本到“会说话的自动化”</h4>
 <ul>
@@ -78,11 +78,11 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <li>抽测热门网站，65.3% 一类 bot 都拦不住，能拦住全部 10 类的只有 2.4%。注意测试方法比往年有调整，不宜跨年比较。</li>
 <li><span class="t p">待核</span> Sumsub《Identity Fraud Report 2026》[11]（已核对厂商原页面）：</li>
 <li>全球身份欺诈率连续两年下降：2024 年 2.6%，2025 年 2.2%，2026 年 1.6%；</li>
-<li>但攻击更复杂了：数字篡改证件占确认欺诈的 17%（2024 年为 5%），深度伪造同比 +31%；</li>
-<li>53% 的企业发现或怀疑过与 AI agent 有关的欺诈。只有 37% 的企业核验是谁授权了某个 agent，只有 12% 能暂停 agent。遭遇过 agent 欺诈的企业里，49% 碰到的是正规 agent 被恶意指令操纵。</li>
-<li><span class="t f">事实</span> 深度伪造攻击 KYC 的标准链条已经成形：伪造证件、换脸，再用虚拟摄像头注入视频流。WEF 2026 报告从地下论坛收集到 17 款换脸工具和 8 款摄像头注入工具，并把“可规模化的注入攻击”列为未来 12–15 个月的主要趋势之一 [13]。</li>
+<li>但攻击更复杂了：在 Sumsub 观测中，数字篡改证件占确认欺诈的 17%（2024 年为 5%），深度伪造同比 +31%；</li>
+<li>53% 的受访企业发现或怀疑过与 AI agent 有关的欺诈。只有 37% 的企业核验是谁授权了某个 agent，只有 12% 能暂停 agent。遭遇过 agent 欺诈的受访企业里，49% 碰到的是正规 agent 被恶意指令操纵。</li>
+<li><span class="t f">事实</span> 世界经济论坛的 Cybercrime Atlas 将深度伪造列为数字身份核验风险 [13]。对平台而言，验证采集链路完整性可以补充活体检测 <span class="t s">推测</span>。</li>
 </ul>
-<p><span class="t s">推测</span> 一个要点是：<strong>欺诈“率”在下降，欺诈“质量”在上升</strong>。粗糙的量产攻击被拦下了，剩下的是多步骤、跨账号、用 AI 拼装的攻击。依赖单点规则（单次活体检测、单个 IP 信誉）的防线，失效会越来越快。</p>
+<p>Sumsub 样本中，身份欺诈率下降，确认欺诈的复杂度指数从 2.1 升至 2.2 [11]。对 UGC 平台，单点检测的局限值得结合自身数据验证 <span class="t s">推测</span>。</p>
 <h3>2. 关键玩家与技术</h3>
 <h4>2.1 防守方格局（按能力分层）</h4>
 <table>
@@ -129,11 +129,11 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </table>
 <h4>2.2 技术对抗的五个焦点</h4>
 <ol>
-<li><strong>会话劫持取代密码破解。</strong> 窃密木马偷的是已登录的会话 token，可以绕过 2FA 和 passkey [17] <span class="t f">事实</span>。防御方向是设备绑定会话（DBSC、token binding）和关键操作再认证 <span class="t s">推测</span>。</li>
+<li><strong>被盗会话可被用于接管账号。</strong> 窃密木马偷的是已登录的会话 token，可以绕过 2FA 和 passkey [17] <span class="t f">事实</span>。防御方向是设备绑定会话（DBSC、token binding）和关键操作再认证 <span class="t s">推测</span>。</li>
 <li><strong>Agent 身份。</strong> 从“猜它是不是 bot”转向“验证它是谁的 agent、被授权做什么” [14] <span class="t f">事实</span>。灰色地带在于，伪装成正规 agent 本身就是一种新攻击 [10]。</li>
 <li><strong>注入攻击与活体检测。</strong> 虚拟摄像头和仿真器注入正在规模化，单次活体检测不再够用，需要检测采集链路的完整性 [13]。</li>
-<li><strong>IP 与地理信号失效。</strong> 园区借助住宅代理获得美国 IP [6] <span class="t f">事实</span>，所以单靠 IP 的风控价值在下降 <span class="t s">推测</span>。</li>
-<li><strong>图谱与群体检测。</strong> 账号农场、刷量和洗钱网络都是“群体”行为，单账号模型看不出来。Roblox 公开表示在用 AI 模型识别异常行为及其关联的小号（alt）[18] <span class="t f">事实</span>。</li>
+<li><strong>IP 与地理信号失效。</strong> 财政部披露园区使用代理服务呈现美国 IP [6] <span class="t f">事实</span>，所以单靠 IP 的风控价值在下降 <span class="t s">推测</span>。</li>
+<li><strong>图谱与群体检测。</strong> 账号农场、刷量和洗钱网络都是“群体”行为，单账号模型看不出来。Roblox 公开介绍了异常行为检测及关联小号的治理措施[18] <span class="t f">事实</span>。</li>
 </ol>
 <h3>3. 法规与执法动态</h3>
 <table>
@@ -154,56 +154,56 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </tr>
 <tr>
 <td>美国 · DOJ Scam Center Strike Force</td>
-<td>2025-11 成立；2026-04-23 起诉缅甸 Shunda 园区的两名经营者，限制超过 7 亿美元加密资产，查封招募用的 Telegram 频道和 503 个假投资网站</td>
+<td>2025-11 成立；2026-04-23 起诉缅甸 Shunda 园区的两名经营者，同批通报还包括查封招募用的 Telegram 频道和 503 个假投资网站。DOJ 与合作方披露累计限制超过 7 亿美元、涉嫌与诈骗洗钱相关的加密资产</td>
 <td>平台上的账号、频道、域名都会成为执法对象和取证来源</td>
 <td>[7] <span class="t f">事实</span></td>
 </tr>
 <tr>
 <td>美国 · OFAC</td>
-<td>2025-10 对太子集团 146 个目标实施美英联合制裁；2026-06-23 追加 9 人 26 实体；2026-12-15 制裁 Laos Mobile 及 5 家柬埔寨安保公司</td>
+<td>2025-10 美国 OFAC 在与英国协调的行动中制裁 146 个与太子集团有关的目标；2026-06-23 追加 9 人 26 实体；2026-12-15 制裁 Laos Mobile 及 5 家柬埔寨安保公司</td>
 <td>制裁名单开始覆盖“基础设施提供方”</td>
-<td>[5][6][9] <span class="t f">事实</span></td>
+<td>[6][9] <span class="t f">事实</span></td>
 </tr>
 <tr>
 <td>美国 · FinCEN</td>
-<td>对 Huione 的 311 条款最终规则（2025-10）；2026-06 提议修订</td>
-<td>担保市场和支付通道被切断</td>
-<td>[5][9] <span class="t f">事实</span></td>
+<td>对 Huione 的 311 条款最终规则（2025-10）；2026-06 提议修订对 Huione Group 的定义 [9c]</td>
+<td>限制 Huione 直接或间接使用美国代理银行服务</td>
+<td>[9c] <span class="t f">事实</span></td>
 </tr>
 <tr>
-<td>欧盟 · PSR/PSD3</td>
-<td>平台接到欺诈内容通知后<strong>未下架</strong>，要对已经赔付消费者的支付机构承担责任；超大平台投放金融广告前须核验广告主资质</td>
-<td>平台第一次可能在欺诈损失上承担金钱责任</td>
-<td>[15] <span class="t p">待核</span>（以律所解读为准，终稿和生效日期待查）</td>
+<td>欧盟 · PSR</td>
+<td>欧洲议会 2026-12-15 二读通过，12-16 签署，截至 12-17 待《官方公报》刊登。第 61 条规定支付服务商按 DSA 通知程序通报。第 82(2) 条规定，托管服务商在不满足 DSA 第 6(1) 条免责条件且非法内容导致第 57 或 60 条所涉欺诈交易时，应补偿支付服务商。第 62 条另规定超大型在线平台和搜索引擎的受监管金融广告资质核验</td>
+<td>第 124 条规定刊登后第 20 天生效，一般在生效 21 个月后适用</td>
+<td>[15] <span class="t f">事实</span></td>
 </tr>
 <tr>
 <td>英国 · Ofcom</td>
-<td>《在线安全法》欺诈广告行为准则草案（2026-07-10 至 10-02 征求意见），适用于 Category 1 和 2A 服务，约 40 项措施；最终声明最迟 2027 年中发布</td>
+<td>《在线安全法》欺诈广告行为准则草案（2026-07-10 至 10-02 征求意见），适用于 Category 1 和 2A 服务。Ofcom 计划最迟 2027 年中发布最终声明</td>
 <td>大平台需要有广告库、账号完整性和申诉机制</td>
 <td>[16] <span class="t f">事实</span></td>
 </tr>
 <tr>
 <td>澳大利亚 · 诈骗防范框架（SPF）</td>
-<td>2026 年指定银行、电信、数字平台三个行业；规则于 2026-08-31 生效；全面生效约在 2027-03-31</td>
-<td>数字平台要承担预防、检测、报告、处置和赔付义务</td>
-<td>[19] <span class="t p">待核</span>（具体覆盖哪些服务类型待查）</td>
+<td>已指定符合定义的即时通信、互联网搜索和社交媒体服务。通常还须满足服务平均每月 20 万澳大利亚活跃用户及集团总收入至少 10 亿澳元的门槛。指定文件以游戏的附属聊天和社交互动为排除示例，Roblox 各服务须按实际功能判断</td>
+<td>适用主体自 2026-09-01 须加入 AFCA 外部争议解决机制，多数义务自 2027-03-31 起适用，其他义务预计于 2027 年底前陆续适用</td>
+<td>[19] <span class="t f">事实</span></td>
 </tr>
 </tbody>
 </table>
-<p><span class="t s">推测</span> 监管思路的变化是：<strong>从“诈骗是用户和骗子之间的事”转向“平台、电信、支付共同承担责任”</strong>。欧盟 PSR 和澳大利亚 SPF 都把平台列为赔付链的一环。英国和欧盟的广告侧义务，则把“验证广告主”变成了默认要求。路透社 2025-11 报道，Meta 内部文件预估约 10%（约 160 亿美元）的年收入来自诈骗和违禁品广告，Meta 称这个估算“粗糙且过度宽泛”[20]。这类报道还在推动这股监管趋势。</p>
+<p><span class="t s">推测</span> 这些变化将防诈责任延伸到部分托管、通信和支付服务。欧盟 PSR 规定特定条件下支付机构可追偿，澳大利亚 SPF 为符合条件的投诉提供争议解决及救济渠道，各辖区的触发条件不同 [15][16][19]。路透社 2025-11 报道，Meta 内部文件预估约 10%（约 160 亿美元）的年收入来自诈骗和违禁品广告，Meta 称这个估算“粗糙且过度宽泛” [20]。</p>
 <h3>4. 具体案例</h3>
 <h4>4.1 太子集团（Prince Group）：v2 待核项“查扣金额”的核验结果</h4>
 <ul>
-<li><span class="t f">事实</span> 2025-10-14，美国纽约东区联邦法院公开起诉书，指控太子集团创始人陈志犯电信欺诈共谋和洗钱共谋。同日，美方对 <strong>约 127,271 BTC</strong> 提起民事没收，起诉时价值约 150 亿美元，DOJ 称这是其历史上最大的没收行动 [5][9]。</li>
-<li><span class="t f">事实</span> 这批币存放在 25 个非托管钱包里。TRM 认为它与 2020-12 所谓的 LuBian 矿池“被盗”事件有关，指出那次事件可能是内部转移而非外部入侵 [5]。</li>
-<li><span class="t f">事实</span> 2026-01-07，柬埔寨宣布逮捕陈志，并应中方请求将他引渡到中国 [21]。（注：有一份 2026-07 的二手资料仍写他“在逃”，与主流报道冲突，以主流报道为准。）</li>
-<li><span class="t p">待核</span> 没收<strong>尚未有最终判决</strong>。据律所解读，法院认定无法把自己的资金追踪到涉案钱包的受害者，不能以所有人身份对没收提出异议，但政府胜诉后受害者可以申请返还（remission）[9b]。</li>
+<li><span class="t f">事实</span> 2025-10-14，美国纽约东区联邦法院公开起诉书，指控太子集团创始人陈志犯电信及电子通信欺诈共谋（wire fraud conspiracy）和洗钱共谋。同日，美方对 <strong>约 127,271 BTC</strong> 提起民事没收，起诉时价值约 150 亿美元，DOJ 称这是其当时规模最大的没收诉讼，公告时比特币已由美国政府控制 [5]。</li>
+<li><span class="t p">待核</span> TRM Labs 将涉案比特币与 2020 年 LuBian 矿池事件联系起来。关于资金当时如何转移，属于该机构的分析 [5]。</li>
+<li><span class="t f">事实</span> 柬埔寨内政部于 2026-01-07 对外宣布，陈志已于 01-06 应中方请求被捕并被移交中国 [21]。</li>
+<li><span class="t f">事实</span> 纽约东区联邦法院 2026-09-25 在 ECF 506 中裁定九名申索人未证明其对涉案比特币的所有权主张，并指出政府胜诉后，符合条件的受害者可申请行政返还。12-04 的公开案卷综述列出尚待审理的动议及上诉。截至 12-17，可查公开材料未见最终没收判决 [9b]。</li>
 <li><strong>核验结论：</strong> “查扣金额”应写成“<strong>约 127,271 BTC（民事没收程序中，按 2025-10 起诉时价格约 150 亿美元，美元价值随币价波动）</strong>”。不宜写成“已没收 150 亿美元”。</li>
 </ul>
 <h4>4.2 园区基础设施打击：Laos Mobile（2026-12-15）</h4>
 <ul>
-<li><span class="t f">事实</span> 这是首次以“为园区提供网络和代理”为由制裁一家电信运营商 [6]。v2 写的“2026-12-16”应更正为 <strong>2026-12-15</strong>（以财政部新闻稿日期为准）。</li>
-<li><span class="t s">推测</span> 启示：今后平台看到的“美国用户”，有相当一部分可能来自园区里的代理出口。注册风控需要识别住宅代理和数据中心代理，也需要做设备与行为的一致性校验。</li>
+<li><span class="t f">事实</span> OFAC 将为园区提供网络和代理服务的电信运营商列入制裁名单 [6]。v2 写的“2026-12-16”应更正为 <strong>2026-12-15</strong>（以财政部新闻稿日期为准）。</li>
+<li><span class="t s">推测</span> 启示：该案表明平台注册风控需要结合 IP 以外的证据。注册风控需要识别住宅代理和数据中心代理，也需要做设备与行为的一致性校验。</li>
 </ul>
 <h4>4.3 Roblox 生态：资产、账号、开发者</h4>
 <table>
@@ -217,40 +217,40 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </thead>
 <tbody>
 <tr>
-<td>乌克兰警方抓获盗号团伙，涉及 61 万个 Roblox 账号</td>
-<td>2025-10 至 2026-01 作案，2026-04 抓获</td>
-<td>把窃密木马伪装成“游戏增强/免费奖励”工具散播；按账号里的限量物品和 Robux 余额给账号分级定价，在俄罗斯域名网站和封闭社群出售，获利约 22.7 万美元</td>
-<td>[17b] <span class="t f">事实</span></td>
+<td>乌克兰 Roblox 盗号案</td>
+<td>2026-04 警方通报，2026-09 检方更新</td>
+<td>检方称三名嫌疑人在 2025-05 至 2026-04 窃取了超过 61 万个账号的访问凭据，并涉嫌转售账号</td>
+<td>[17b] <span class="t f">事实</span>（指控及调查范围）</td>
 </tr>
 <tr>
-<td>开发者整个游戏被盗</td>
-<td>2026-04 至 06</td>
-<td>在 Discord 上以“项目经理”招聘为诱饵，让开发者安装名为 <code>robase</code> 的 Python“数据库工具”（实为窃密木马）；偷走会话后修改 2FA 和 passkey，夺走 group、游戏和 Robux；有开发者自述 30 多天未能通过客服追回，媒体介入后才有进展</td>
-<td>[17] <span class="t f">事实</span>（Malwarebytes 转述 404 Media）</td>
+<td>开发者失去游戏和群组控制权</td>
+<td>2026-06 媒体报道</td>
+<td>404 Media 采访的开发者报告称，账号被接管，游戏、群组和 Robux 余额受影响</td>
+<td>[17] <span class="t f">事实</span>（报道的个案，恢复时效尚无平台总体数据）</td>
 </tr>
 <tr>
 <td>PyPI 恶意包 <code>roboat-utils</code>（MAL-2026-2512）</td>
-<td>2026-04-08</td>
-<td>克隆正规的 Roblox API 封装库，新版本与恶意依赖同时发布，随后迅速删除；属于 “2026-03-rowrap” 系列行动</td>
+<td>OSV 于 2026-04-08 发布记录</td>
+<td>OSV 将该包标为恶意 Roblox API 封装库所用的依赖</td>
 <td>[23] <span class="t f">事实</span></td>
 </tr>
 <tr>
-<td>已验证年龄账号在 eBay 转售</td>
+<td>声称通过年龄检查的账号在 eBay 挂牌</td>
 <td>2026-01</td>
-<td>面部年龄检查上线几天后，“已验证”账号就以约 3–8 美元挂牌；Roblox 表示会要求重新验证，并测试“持续年龄检查”</td>
-<td>[24] <span class="t f">事实</span>（多家媒体报道一致；v2 写的“约 5 美元”在这个区间内，可以保留）</td>
+<td>Daily Dot 报道的挂牌样本为 2.99 至 19.99 美元，其中一例为 5 美元。WIRED 观察到约 4 美元的挂牌</td>
+<td>[24] <span class="t f">事实</span>（报道所见挂牌价）</td>
 </tr>
 <tr>
 <td>平台指标被刷</td>
 <td>2026</td>
-<td>社区反映关注数、收藏数、group 成员数、商品数据被刷，把玩家引向低质或诈骗游戏；bot 转向小游戏以规避新上线的检测</td>
+<td>社区反映关注数、收藏数、group 成员数、商品数据被刷，把玩家引向低质或诈骗游戏</td>
 <td>[25] <span class="t p">待核</span>（社区帖，非官方）</td>
 </tr>
 <tr>
-<td>钓鱼规模</td>
-<td>2026-07</td>
-<td>NordVPN 称 Roblox 是被冒充第二多的品牌（占 12.32%），一周内监测到 196 个 Roblox 钓鱼地址；钓鱼页还会索要 2FA 码、备用码和 PIN</td>
-<td>[26] <span class="t p">待核</span>（厂商数据经二手转述）</td>
+<td>钓鱼案例</td>
+<td>2026 年报道</td>
+<td>媒体报道了以 Roblox 为目标的钓鱼活动</td>
+<td>[26] <span class="t p">待核</span>（普遍性需要独立数据）</td>
 </tr>
 <tr>
 <td>平台侧反制</td>
@@ -260,7 +260,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </tr>
 </tbody>
 </table>
-<p><span class="t s">推测</span> 这些案例连起来看，Roblox 生态的攻击目标在升级：<strong>从玩家的物品（beaming），到账号批量转卖，再到开发者的整个游戏和 group</strong>。原因是开发者账号同时控制收入（Robux 和 DevEx）、玩家触达和可以被植入恶意代码的资产，价值最高。社区里的“外包/招聘”文化和大量第三方工具（Python 库、插件），则提供了天然的诱饵。</p>
+<p><span class="t s">推测</span> 开发者账号同时控制游戏、玩家触达及收入，个案提示平台应将开发者资产纳入重点防护。现有案例缺少按年、按目标分类的可比事件数据。</p>
 <h3>5. 对大型 UGC 平台（如 Roblox）的启示</h3>
 <table>
 <thead>
@@ -281,7 +281,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <tr>
 <td>2</td>
 <td><strong>指标完整性</strong>：在发现排序、推荐和 Creator Store 排名里，对低可信账号贡献的访问、收藏、关注打折；向创作者公开刷量处置的透明度报告</td>
-<td>刷量会误导玩家，也会误导 AI 搭建助手的资产检索（与 v2 线四相连）</td>
+<td>社区报告提示刷量风险。它影响 Creator Store 或 AI 助手检索的程度仍待验证（参见 v2 线四）</td>
 <td>高</td>
 </tr>
 <tr>
@@ -310,7 +310,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </tr>
 <tr>
 <td>7</td>
-<td><strong>合规映射</strong>：跟踪欧盟 PSR“通知后未下架”的责任、英国欺诈广告准则（需先确认平台是否属于 Category 1）、澳大利亚 SPF 数字平台义务；建立欺诈内容通知与下架的 SLA 和留痕</td>
+<td><strong>合规映射</strong>：跟踪欧盟 PSR“通知后未下架”的责任、英国欺诈广告准则（需先确认平台是否属于 Category 1）、澳大利亚 SPF 的服务范围与数字平台义务；建立欺诈内容通知与下架的 SLA 和留痕</td>
 <td>平台开始进入赔付链 [15][16][19]</td>
 <td>中</td>
 </tr>
@@ -327,7 +327,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <li><strong>1–3 年 <span class="t s">推测</span>：</strong></li>
 <li>欧美执法继续沿“基础设施”路线打击：制裁对象会从电信、安保公司扩展到支付通道、代理服务商和云服务。</li>
 <li>Agent 身份标准（签名 agent）会在支付和电商领域先落地，UGC 平台随后跟进。</li>
-<li>欧盟、英国、澳大利亚的平台责任条款陆续生效，2027 年是关键年份。</li>
+<li>2027 年关注澳大利亚 SPF 和英国 Ofcom 的实施节点。欧盟 PSR 的通常适用日期取决于《官方公报》刊登日。</li>
 <li>深度伪造注入会让“单次活体检测”逐步退出高风险场景。</li>
 <li><strong>5–10 年 <span class="t s">推测</span>：</strong></li>
 <li>诈骗产业在地理上进一步分散（UNODC 已观察到向非洲、南亚、中东、太平洋岛国扩散 [4]）。</li>
@@ -354,7 +354,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <tbody>
 <tr>
 <td>太子集团查扣金额</td>
-<td>约 127,271 BTC，民事没收程序中，按 2025-10 起诉时价格约 150 亿美元；尚无最终判决；陈志已于 2026-01 被引渡到中国 [5][9][21]</td>
+<td>约 127,271 BTC，民事没收程序中，按 2025-10 起诉时价格约 150 亿美元；尚无最终判决；柬埔寨于 2026-01-07 公告称陈志前一日被移交中国 [5][9b][21]</td>
 <td>✅ 已核（金额已核，程序状态待更新）</td>
 </tr>
 <tr>
@@ -364,7 +364,7 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 </tr>
 <tr>
 <td>“2026-04 美国 Scam Center Strike Force 起诉缅甸园区经营者”</td>
-<td>2026-04-23，DOJ 起诉 Huang Xingshan、Jiang Wen Jie（Shunda 园区），限制超过 7 亿美元加密资产 [7]</td>
+<td>2026-04-23，DOJ 公布对 Huang Xingshan、Jiang Wen Jie（Shunda 园区）的刑事指控，并通报跨机构累计限制超过 7 亿美元加密资产 [7]</td>
 <td>✅ 已核</td>
 </tr>
 <tr>
@@ -373,51 +373,52 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 <td>⚠️ 数字已核，仍属厂商数据</td>
 </tr>
 <tr>
-<td>Sumsub：篡改证件 17%（2024 年为 5%）、12% 能暂停 agent、53% 遇到过 agent 欺诈</td>
+<td>Sumsub：篡改证件 17%（2024 年为 5%）、12% 能暂停 agent、53% 的受访企业发现或怀疑存在相关欺诈</td>
 <td>与 Sumsub 2026 报告原页面一致 [11]</td>
 <td>⚠️ 数字已核，仍属厂商数据</td>
 </tr>
 <tr>
 <td>已验证账号约 5 美元转售（与 Age 线交叉）</td>
-<td>2026-01 多家媒体报道 eBay 挂牌价约 3–8 美元 [24]</td>
+<td>Daily Dot 报道一例 5 美元挂牌，所列样本为 2.99 至 19.99 美元 [24]</td>
 <td>✅ 已核</td>
 </tr>
 <tr>
 <td>OSV MAL-2026-2512</td>
-<td>对应 PyPI 包 <code>roboat-utils</code>，是恶意克隆的 Roblox API 封装库（2026-04-08）[23]</td>
+<td>对应 PyPI 包 <code>roboat-utils</code>，是恶意 Roblox API 封装库使用的依赖（OSV 记录发布于 2026-04-08）[23]</td>
 <td>✅ 已核，含义已明确</td>
 </tr>
 </tbody>
 </table>
 <h3>8. 来源</h3>
 <ol>
-<li>SecurityWeek — FBI: Cybercrime losses neared $21 billion in 2025 (2026-04) <a href="https://www.securityweek.com/fbi-cybercrime-losses-neared-21-billion-in-2025/" target="_blank" rel="noopener">https://www.securityweek.com/fbi-cybercrime-losses-neared-21-billion-in-2025/</a> ；The Block — FBI crypto-related losses $11.4B <a href="https://www.theblock.co/post/397134/fbi-says-crypto-related-fraud-losses-hit-record-11-4-billion-in-2025-with-seniors-bearing-the-brunt" target="_blank" rel="noopener">https://www.theblock.co/post/397134/fbi-says-crypto-related-fraud-losses-hit-record-11-4-billion-in-2025-with-seniors-bearing-the-brunt</a></li>
+<li>FBI IC3 — 2025 Annual Report <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf" target="_blank" rel="noopener">https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf</a></li>
 <li>FTC — FTC data show people reported losing $3.5 billion to imposter scams in 2025 (2026-06) <a href="https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025" target="_blank" rel="noopener">https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025</a> ；FTC JEC testimony on the rising scam economy <a href="https://www.ftc.gov/system/files/ftc_gov/pdf/ftc-testimony-jec-hearing-on-the-rising-scam-economy.pdf" target="_blank" rel="noopener">https://www.ftc.gov/system/files/ftc_gov/pdf/ftc-testimony-jec-hearing-on-the-rising-scam-economy.pdf</a></li>
-<li>Infosecurity Magazine — Impersonation fraud drives record $17bn in crypto losses (Chainalysis, 2026-01) <a href="https://www.infosecurity-magazine.com/news/impersonation-fraud-record-17bn/" target="_blank" rel="noopener">https://www.infosecurity-magazine.com/news/impersonation-fraud-record-17bn/</a> ；Decrypt <a href="https://decrypt.co/354624" target="_blank" rel="noopener">https://decrypt.co/354624</a></li>
-<li>AP via ClickOnDetroit — International criminal groups use technology to expand in and beyond Asia, UN report says (2026-07-21) <a href="https://www.clickondetroit.com/news/world/2026/07/21/international-criminal-groups-use-technology-to-expand-in-and-beyond-asia-un-report-says/" target="_blank" rel="noopener">https://www.clickondetroit.com/news/world/2026/07/21/international-criminal-groups-use-technology-to-expand-in-and-beyond-asia-un-report-says/</a> ；Decrypt <a href="https://decrypt.co/374140" target="_blank" rel="noopener">https://decrypt.co/374140</a> ；Euronews (UNODC 2025-04) <a href="https://www.euronews.com/2025/04/21/asian-scam-operations-worth-35-billion-spreading-across-the-world-un-warns" target="_blank" rel="noopener">https://www.euronews.com/2025/04/21/asian-scam-operations-worth-35-billion-spreading-across-the-world-un-warns</a></li>
-<li>TRM Labs — Operation Prince: Inside the global effort that led to the largest forfeiture in US history (2025-10-21) <a href="https://www.trmlabs.com/resources/blog/operation-prince-inside-the-global-effort-that-led-to-the-largest-forfeiture-in-us-history" target="_blank" rel="noopener">https://www.trmlabs.com/resources/blog/operation-prince-inside-the-global-effort-that-led-to-the-largest-forfeiture-in-us-history</a></li>
+<li>Chainalysis — 2026 Crypto Crime Report, Scams <a href="https://www.chainalysis.com/blog/crypto-scams-2026/" target="_blank" rel="noopener">https://www.chainalysis.com/blog/crypto-scams-2026/</a></li>
+<li>UNODC 新闻稿（经 PublicNow 分发） <a href="https://www.publicnow.com/view/2362E5AE1040544993D03403F48FC18ADD1C1DE1" target="_blank" rel="noopener">https://www.publicnow.com/view/2362E5AE1040544993D03403F48FC18ADD1C1DE1</a> ；AP <a href="https://apnews.com/article/7b096f2a77f73f7e1cea428db056049a" target="_blank" rel="noopener">https://apnews.com/article/7b096f2a77f73f7e1cea428db056049a</a></li>
+<li>美国 DOJ — 陈志起诉书与民事没收公告 <a href="https://www.justice.gov/opa/pr/chairman-prince-group-indicted-operating-cambodian-forced-labor-scam-compounds-engaged" target="_blank" rel="noopener">https://www.justice.gov/opa/pr/chairman-prince-group-indicted-operating-cambodian-forced-labor-scam-compounds-engaged</a> ；TRM Labs — Operation Prince: Inside the global effort that led to the largest forfeiture in US history (2025-10-21) <a href="https://www.trmlabs.com/resources/blog/operation-prince-inside-the-global-effort-that-led-to-the-largest-forfeiture-in-us-history" target="_blank" rel="noopener">https://www.trmlabs.com/resources/blog/operation-prince-inside-the-global-effort-that-led-to-the-largest-forfeiture-in-us-history</a></li>
 <li>U.S. Treasury — Treasury Targets Enablers of Human Trafficking and Scam Compounds (sb0711, 2026-12-15) <a href="https://home.treasury.gov/news/press-releases/sb0711" target="_blank" rel="noopener">https://home.treasury.gov/news/press-releases/sb0711</a></li>
 <li>U.S. DOJ — Scam Center Strike Force Takes Major Actions Against Southeast Asian Scam Centers Targeting Americans (2026-04-23) <a href="https://www.justice.gov/opa/pr/scam-center-strike-force-takes-major-actions-against-southeast-asian-scam-centers-targeting" target="_blank" rel="noopener">https://www.justice.gov/opa/pr/scam-center-strike-force-takes-major-actions-against-southeast-asian-scam-centers-targeting</a></li>
 <li>TRM Labs — How Telegram's ban on Huione and Xinbi has reshaped the guarantee services landscape <a href="https://www.trmlabs.com/resources/blog/how-telegrams-ban-on-huione-and-xinbi-has-reshaped-the-guarantee-services-landscape" target="_blank" rel="noopener">https://www.trmlabs.com/resources/blog/how-telegrams-ban-on-huione-and-xinbi-has-reshaped-the-guarantee-services-landscape</a> ；Flare — The Tudou succession <a href="https://flare.io/learn/resources/blog/tudou-succession-guarantee-marketplaces" target="_blank" rel="noopener">https://flare.io/learn/resources/blog/tudou-succession-guarantee-marketplaces</a> ；Chainalysis — Huione Group shutdown <a href="https://www.chainalysis.com/blog/huione-group-shutdown-future-of-crypto-scam-infrastructure/" target="_blank" rel="noopener">https://www.chainalysis.com/blog/huione-group-shutdown-future-of-crypto-scam-infrastructure/</a></li>
-<li>U.S. Treasury — Treasury Further Dismantles Overseas Scam Operations Targeting Americans (sb0538, 2026-06-23) <a href="https://home.treasury.gov/news/press-releases/sb0538" target="_blank" rel="noopener">https://home.treasury.gov/news/press-releases/sb0538</a> ；HSF Kramer — OFAC expands sanctions on Prince Group <a href="https://www.hsfkramer.com/notes/sanctions/2026-posts/ofac-expands-sanctions-on-prince-group-tied-to-global-scam-operations" target="_blank" rel="noopener">https://www.hsfkramer.com/notes/sanctions/2026-posts/ofac-expands-sanctions-on-prince-group-tied-to-global-scam-operations</a></li>
-<li>9b. JD Supra — Prince Group bitcoin forfeiture: scam victims still have a path to recovery <a href="https://www.jdsupra.com/legalnews/prince-group-bitcoin-forfeiture-scam-7732029/" target="_blank" rel="noopener">https://www.jdsupra.com/legalnews/prince-group-bitcoin-forfeiture-scam-7732029/</a></li>
-<li>DataDome — State of Bot &amp; Agent Security Report 2026 <a href="https://datadome.co/resources/bot-security-report/" target="_blank" rel="noopener">https://datadome.co/resources/bot-security-report/</a> ；SiliconANGLE (2026-09-22) <a href="https://siliconangle.com/2026/09/22/datadome-report-finds-bad-bot-traffic-growing-nine-times-faster-than-human-traffic/" target="_blank" rel="noopener">https://siliconangle.com/2026/09/22/datadome-report-finds-bad-bot-traffic-growing-nine-times-faster-than-human-traffic/</a> ；Help Net Security (2026-09-23) <a href="https://www.helpnetsecurity.com/2026/09/23/datadome-growing-bad-bot-traffic-report/" target="_blank" rel="noopener">https://www.helpnetsecurity.com/2026/09/23/datadome-growing-bad-bot-traffic-report/</a></li>
+<li>U.S. Treasury — 2025-10 美英协调行动 <a href="https://home.treasury.gov/news/press-releases/sb0278" target="_blank" rel="noopener">https://home.treasury.gov/news/press-releases/sb0278</a> ；Treasury Further Dismantles Overseas Scam Operations Targeting Americans (sb0538, 2026-06-23) <a href="https://home.treasury.gov/news/press-releases/sb0538" target="_blank" rel="noopener">https://home.treasury.gov/news/press-releases/sb0538</a> ；HSF Kramer — OFAC expands sanctions on Prince Group <a href="https://www.hsfkramer.com/notes/sanctions/2026-posts/ofac-expands-sanctions-on-prince-group-tied-to-global-scam-operations" target="_blank" rel="noopener">https://www.hsfkramer.com/notes/sanctions/2026-posts/ofac-expands-sanctions-on-prince-group-tied-to-global-scam-operations</a></li>
+<li>9b. 美国纽约东区联邦法院 — ECF 506 <a href="https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_25-cv-05745/pdf/USCOURTS-nyed-1_25-cv-05745-1.pdf" target="_blank" rel="noopener">https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_25-cv-05745/pdf/USCOURTS-nyed-1_25-cv-05745-1.pdf</a> ；Marin &amp; Murphy（12-04 案卷综述） <a href="https://marinmurphylaw.com/prince-group-bitcoin-forfeiture-scam-victims-recovery" target="_blank" rel="noopener">https://marinmurphylaw.com/prince-group-bitcoin-forfeiture-scam-victims-recovery</a></li>
+<li>9c. FinCEN — Huione Group 最终规则 <a href="https://www.fincen.gov/news/news-releases/fincen-issues-final-rule-severing-huione-group-us-financial-system/" target="_blank" rel="noopener">https://www.fincen.gov/news/news-releases/fincen-issues-final-rule-severing-huione-group-us-financial-system/</a> ；定义修订的征求意见公告 <a href="https://www.fincen.gov/news/news-releases/fincen-extends-comment-period-proposed-rule-amend-definition-huione-group" target="_blank" rel="noopener">https://www.fincen.gov/news/news-releases/fincen-extends-comment-period-proposed-rule-amend-definition-huione-group</a></li>
+<li>DataDome — State of Bot &amp; Agent Security Report 2026 <a href="https://datadome.co/resources/bot-and-agent-security-report/" target="_blank" rel="noopener">https://datadome.co/resources/bot-and-agent-security-report/</a> ；SiliconANGLE (2026-09-22) <a href="https://siliconangle.com/2026/09/22/datadome-report-finds-bad-bot-traffic-growing-nine-times-faster-than-human-traffic/" target="_blank" rel="noopener">https://siliconangle.com/2026/09/22/datadome-report-finds-bad-bot-traffic-growing-nine-times-faster-than-human-traffic/</a> ；Help Net Security (2026-09-23) <a href="https://www.helpnetsecurity.com/2026/09/23/datadome-growing-bad-bot-traffic-report/" target="_blank" rel="noopener">https://www.helpnetsecurity.com/2026/09/23/datadome-growing-bad-bot-traffic-report/</a></li>
 <li>Sumsub — Identity Fraud Report 2026 <a href="https://sumsub.com/identity-fraud-report-2026/" target="_blank" rel="noopener">https://sumsub.com/identity-fraud-report-2026/</a></li>
-<li>U.S. Secret Service — SIM farm takedown, NY tri-state (2025-09) <a href="https://www.secretservice.gov/node/9308" target="_blank" rel="noopener">https://www.secretservice.gov/node/9308</a> ；The Register <a href="https://www.theregister.com/2025/09/23/secret_service_sim_bust/" target="_blank" rel="noopener">https://www.theregister.com/2025/09/23/secret_service_sim_bust/</a></li>
-<li>World Economic Forum — Unmasking Cybercrime: Strengthening Digital Identity Verification against Deepfakes (2026) <a href="https://reports.weforum.org/docs/WEF_Unmasking_Cybercrime_Strengthening_Digital_Identity_Verification_against_Deepfakes_2026.pdf" target="_blank" rel="noopener">https://reports.weforum.org/docs/WEF_Unmasking_Cybercrime_Strengthening_Digital_Identity_Verification_against_Deepfakes_2026.pdf</a></li>
+<li>The Register — 转述美国特勤局的 SIM 农场公告（2025-09） <a href="https://www.theregister.com/2025/09/23/secret_service_sim_bust/" target="_blank" rel="noopener">https://www.theregister.com/2025/09/23/secret_service_sim_bust/</a></li>
+<li>World Economic Forum — Cybercrime Atlas, Unmasking Cybercrime <a href="https://initiatives.weforum.org/cybercrime-atlas/" target="_blank" rel="noopener">https://initiatives.weforum.org/cybercrime-atlas/</a></li>
 <li>Visa — Trusted Agent Protocol (2025-10-14) <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html" target="_blank" rel="noopener">https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21716.html</a> ；Cloudflare — Securing agentic commerce <a href="https://blog.cloudflare.com/secure-agentic-commerce/" target="_blank" rel="noopener">https://blog.cloudflare.com/secure-agentic-commerce/</a></li>
-<li>Norton Rose Fulbright — PSD3 and PSR: From provisional agreement to 2026 readiness (2026-03) <a href="https://www.nortonrosefulbright.com/en/insights/publications/2026/03/psd3-and-psr-from-provisional-agreement-to-2026-readiness" target="_blank" rel="noopener">https://www.nortonrosefulbright.com/en/insights/publications/2026/03/psd3-and-psr-from-provisional-agreement-to-2026-readiness</a> ；Stibbe <a href="https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the" target="_blank" rel="noopener">https://www.stibbe.com/publications-and-insights/what-changes-now-that-the-european-parliament-has-adopted-psd3-and-the</a></li>
+<li>欧洲议会 — 立法程序 2023/0210(COD) <a href="https://oeil.europarl.europa.eu/oeil/ga/procedure-file?reference=2023%2F0210%28COD%29" target="_blank" rel="noopener">https://oeil.europarl.europa.eu/oeil/ga/procedure-file?reference=2023%2F0210%28COD%29</a> ；欧盟理事会 — 08543/1/2026 REV 1，第 61、62、82、124 条 <a href="https://data.consilium.europa.eu/doc/document/ST-8543-2026-REV-1/en/pdf" target="_blank" rel="noopener">https://data.consilium.europa.eu/doc/document/ST-8543-2026-REV-1/en/pdf</a></li>
 <li>Ofcom — Consultation: Fraudulent Advertising Codes of Practice (2026-07-10) <a href="https://www.ofcom.org.uk/online-safety/online-fraud/consultation-fraudulent-advertising-code-of-practice" target="_blank" rel="noopener">https://www.ofcom.org.uk/online-safety/online-fraud/consultation-fraudulent-advertising-code-of-practice</a> ；Lewis Silkin (2026-07-14) <a href="https://www.lewissilkin.com/insights/2026/07/14/ofcom-consults-about-draft-code-on-fraudulent-advertising-102nbfb" target="_blank" rel="noopener">https://www.lewissilkin.com/insights/2026/07/14/ofcom-consults-about-draft-code-on-fraudulent-advertising-102nbfb</a></li>
-<li>Malwarebytes — Roblox developers are losing entire games to malware attacks (2026-06-17) <a href="https://www.malwarebytes.com/blog/scams/2026/06/roblox-developers-are-losing-entire-games-to-malware-attacks" target="_blank" rel="noopener">https://www.malwarebytes.com/blog/scams/2026/06/roblox-developers-are-losing-entire-games-to-malware-attacks</a></li>
-<li>17b. The Record — Ukrainian police detain hackers suspected of stealing thousands of Roblox accounts for resale (2026-04-28) <a href="https://therecord.media/ukraine-police-detain-hackers-suspected-of-stealing-roblox-accounts" target="_blank" rel="noopener">https://therecord.media/ukraine-police-detain-hackers-suspected-of-stealing-roblox-accounts</a></li>
+<li>404 Media — Hackers Are Hijacking Entire Roblox Games Now <a href="https://www.404media.co/hackers-are-hijacking-entire-roblox-games-now/" target="_blank" rel="noopener">https://www.404media.co/hackers-are-hijacking-entire-roblox-games-now/</a> ；Malwarebytes — Roblox developers are losing entire games to malware attacks (2026-06-17) <a href="https://www.malwarebytes.com/blog/scams/2026/06/roblox-developers-are-losing-entire-games-to-malware-attacks" target="_blank" rel="noopener">https://www.malwarebytes.com/blog/scams/2026/06/roblox-developers-are-losing-entire-games-to-malware-attacks</a></li>
+<li>17b. The Record — Ukrainian police detain hackers suspected of stealing thousands of Roblox accounts for resale (2026-04-28) <a href="https://therecord.media/ukraine-police-detain-hackers-suspected-of-stealing-roblox-accounts" target="_blank" rel="noopener">https://therecord.media/ukraine-police-detain-hackers-suspected-of-stealing-roblox-accounts</a> ；检方 9 月更新（The Record） <a href="https://therecord.media/ukraine-roblox-hacker-arrested" target="_blank" rel="noopener">https://therecord.media/ukraine-roblox-hacker-arrested</a> ；乌克兰网络警察 <a href="https://cyberpolice.gov.ua/news/prodaly-vykradeni-igrovi-akaunty-na--mln-grn-policzejski-lvivshhyny-zatrymaly-xakerske-ugrupovannya-5090/" target="_blank" rel="noopener">https://cyberpolice.gov.ua/news/prodaly-vykradeni-igrovi-akaunty-na--mln-grn-policzejski-lvivshhyny-zatrymaly-xakerske-ugrupovannya-5090/</a></li>
 <li>Roblox DevForum（官方）— Preventing Account Farming and Exploits (2025-01-08) <a href="https://devforum.roblox.com/t/preventing-account-farming-and-exploits/3360580" target="_blank" rel="noopener">https://devforum.roblox.com/t/preventing-account-farming-and-exploits/3360580</a> ；An Update on Automated Action Against Modified Clients (2025-05-06) <a href="https://devforum.roblox.com/t/an-update-on-automated-action-against-modified-clients/3640609" target="_blank" rel="noopener">https://devforum.roblox.com/t/an-update-on-automated-action-against-modified-clients/3640609</a></li>
-<li>Federal Register of Legislation (AU) — SPF Designation 2026 <a href="https://www.legislation.gov.au/F2026L00627/asmade" target="_blank" rel="noopener">https://www.legislation.gov.au/F2026L00627/asmade</a> ；SPF Rules 2026 <a href="https://www.legislation.gov.au/F2026L01140/asmade" target="_blank" rel="noopener">https://www.legislation.gov.au/F2026L01140/asmade</a> ；ASIC — SPF <a href="https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework" target="_blank" rel="noopener">https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework</a> ；Baker McKenzie (2026-06) <a href="https://www.bakermckenzie.com/en/insight/publications/2026/06/australia-scams-prevention-draft-code-and-rules-released" target="_blank" rel="noopener">https://www.bakermckenzie.com/en/insight/publications/2026/06/australia-scams-prevention-draft-code-and-rules-released</a></li>
+<li>澳大利亚联邦立法登记册 — Designation 2026，第 5–7、15、103 条 <a href="https://www.legislation.gov.au/F2026L00627/asmade/text" target="_blank" rel="noopener">https://www.legislation.gov.au/F2026L00627/asmade/text</a> ；SPF Rules 2026，第 1-5、1-6、3-10 条 <a href="https://www.legislation.gov.au/F2026L01140/asmade/text" target="_blank" rel="noopener">https://www.legislation.gov.au/F2026L01140/asmade/text</a> ；ASIC 实施时间表 <a href="https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework" target="_blank" rel="noopener">https://www.asic.gov.au/regulatory-resources/scams/scams-prevention-framework</a></li>
 <li>Which? — Leaked Meta documents predicted 10% of its revenue came from scam ads (Reuters 报道转述) <a href="https://www.which.co.uk/news/article/meta-predicted-10-of-its-revenue-came-from-scam-ads-last-year-leaked-documents-show-aAbZ43n3bWRy" target="_blank" rel="noopener">https://www.which.co.uk/news/article/meta-predicted-10-of-its-revenue-came-from-scam-ads-last-year-leaked-documents-show-aAbZ43n3bWRy</a></li>
-<li>NBC News — Cambodia extradites alleged scam kingpin Chen Zhi to China (2026-01) <a href="https://www.nbcnews.com/world/asia/cambodia-extradites-alleged-scam-kingpin-chen-zhi-china-rcna252929" target="_blank" rel="noopener">https://www.nbcnews.com/world/asia/cambodia-extradites-alleged-scam-kingpin-chen-zhi-china-rcna252929</a> ；Global Initiative (2026-01-29) <a href="https://globalinitiative.net/analysis/will-chen-zhis-arrest-and-extradition-be-a-wake-up-call-for-scam-bosses-in-the-mekon" target="_blank" rel="noopener">https://globalinitiative.net/analysis/will-chen-zhis-arrest-and-extradition-be-a-wake-up-call-for-scam-bosses-in-the-mekon</a></li>
-<li>Arkose Labs — Roblox case study <a href="https://arkoselabs.com/resource/roblox-protects-meaningful-game-engagement-with-enforcement" target="_blank" rel="noopener">https://arkoselabs.com/resource/roblox-protects-meaningful-game-engagement-with-enforcement</a></li>
+<li>AP — Cambodia extradites alleged scam kingpin Chen Zhi to China (2026-01-07) <a href="https://apnews.com/article/b32da55af90841d6b2b95cc6334f3fa7" target="_blank" rel="noopener">https://apnews.com/article/b32da55af90841d6b2b95cc6334f3fa7</a> ；Global Initiative (2026-01-29) <a href="https://globalinitiative.net/analysis/will-chen-zhis-arrest-and-extradition-be-a-wake-up-call-for-scam-bosses-in-the-mekon" target="_blank" rel="noopener">https://globalinitiative.net/analysis/will-chen-zhis-arrest-and-extradition-be-a-wake-up-call-for-scam-bosses-in-the-mekon</a></li>
+<li>Arkose Labs — Roblox case study <a href="https://www.arkoselabs.com/resource/roblox-protects-meaningful-game-engagement-with-enforcement-case-study" target="_blank" rel="noopener">https://www.arkoselabs.com/resource/roblox-protects-meaningful-game-engagement-with-enforcement-case-study</a></li>
 <li>OSV — MAL-2026-2512 (roboat-utils, PyPI, 2026-04-08) <a href="https://osv.dev/vulnerability/MAL-2026-2512" target="_blank" rel="noopener">https://osv.dev/vulnerability/MAL-2026-2512</a></li>
 <li>Daily Dot — Age-verified Roblox accounts on eBay (2026-01) <a href="https://www.dailydot.com/news/age-verified-roblox-accounts-ebay/" target="_blank" rel="noopener">https://www.dailydot.com/news/age-verified-roblox-accounts-ebay/</a> ；9to5Mac (2026-01-14) <a href="https://9to5mac.com/2026/01/14/act-surprised-roblox-ai-powered-age-verification-doesnt-protect-kids/" target="_blank" rel="noopener">https://9to5mac.com/2026/01/14/act-surprised-roblox-ai-powered-age-verification-doesnt-protect-kids/</a></li>
-<li>Roblox DevForum（社区）— Addressing botted followers, favorites, and stats across the platform (2026-08-10) <a href="https://devforum.roblox.com/t/addressing-botted-followers-favorites-and-stats-across-the-platform/4801409" target="_blank" rel="noopener">https://devforum.roblox.com/t/addressing-botted-followers-favorites-and-stats-across-the-platform/4801409</a> ；Roblox bots using smaller games to bypass newly rolled out bot detection <a href="https://devforum.roblox.com/t/roblox-bots-using-smaller-games-to-bypass-newly-rolled-out-bot-detection/4839061" target="_blank" rel="noopener">https://devforum.roblox.com/t/roblox-bots-using-smaller-games-to-bypass-newly-rolled-out-bot-detection/4839061</a></li>
+<li>Roblox DevForum（社区）— Addressing botted followers, favorites, and stats across the platform (2026-08-10) <a href="https://devforum.roblox.com/t/addressing-botted-followers-favorites-and-stats-across-the-platform/4801409" target="_blank" rel="noopener">https://devforum.roblox.com/t/addressing-botted-followers-favorites-and-stats-across-the-platform/4801409</a></li>
 <li>TELUS Wise — Gaming phishing scams (2026-09-03, 引 NordVPN 数据) <a href="https://www.telus.com/en/wise/resources/content/article/gaming-phishing-scams" target="_blank" rel="noopener">https://www.telus.com/en/wise/resources/content/article/gaming-phishing-scams</a> ；Digital Trends <a href="https://www.digitaltrends.com/gaming/scammers-are-going-after-young-roblox-players-and-their-robux/" target="_blank" rel="noopener">https://www.digitaltrends.com/gaming/scammers-are-going-after-young-roblox-players-and-their-robux/</a></li>
 </ol>
 <hr />
