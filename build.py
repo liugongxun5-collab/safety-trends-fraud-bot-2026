@@ -18,6 +18,6 @@ a{color:#0969da;word-break:break-all}.t{display:inline-block;font-size:12px;padd
 .f{background:#dcfce7;color:#166534}.p{background:#fef3c7;color:#92400e}.s{background:#e0e7ff;color:#3730a3}.a{background:#fce7f3;color:#9d174d}
 @media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}table{background:#161b22}th{background:#2a1a10}td,th{border-color:#30363d}blockquote{background:#1c140f;color:#bbb}code{background:#262c36}h3{color:#fb923c}a{color:#58a6ff}}"""
 html=f"""<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Fraud 与 Bot 行业：产业链与对抗（深度版 2026-12）</title><style>{css}</style></head><body>{body}</body></html>"""
+<title>Fraud 与 Bot 行业：产业链与对抗（深度版 2026-12 · v4）</title><style>{css}</style></head><body>{body}</body></html>"""
 open('index.html','w',encoding='utf-8').write(html)
 print(len(html), html.count('href='))
