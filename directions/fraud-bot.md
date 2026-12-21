@@ -6,7 +6,7 @@
 
 ### 0. 一段话结论
 
-2025–2026 年，fraud 与 bot 行业有三个结构性变化。**第一，诈骗变成一个有上下游的产业。** 东南亚强迫劳动园区负责“生产”，Telegram 担保市场和稳定币负责“清算”，代理 IP、SIM 和账号农场负责“分发”。美国 2025 年报告的网络犯罪损失约 209 亿美元，其中加密投资诈骗约 72 亿美元。投资诈骗大类共约 86.5 亿美元，居正式分类首位 [1]。**第二，执法从抓人转向打基础设施。** 2025-10 太子集团一案中，美方就已由美国政府控制的比特币提起 DOJ 当时规模最大的民事没收诉讼（127,271 BTC，起诉时约 150 亿美元）；2026 年制裁对象扩展到给园区拉网线的老挝电信商和看守园区的安保公司 [5][6][7]。**第三，自动化流量要分成“恶意 bot”和“agent”两类来看。** “自动化已超过一半流量”不等于“恶意流量过半”。按 Imperva 口径，2025 年自动化占 53%，其中厂商判定为恶意的约 40%；合法 AI agent 只占约 2% 的会话，但增长最快 [30][31]。恶意 bot 开始冒充 agent，正规 agent 也会被劫持或越界使用。防御的重点因此不是“拦掉所有自动化”，而是按**身份、授权、意图、行为**分道处理：让授权 agent 走专用通道，对滥用 agent 收紧权限，对恶意 bot 直接阻断 [推测]。对 Roblox 这样的 UGC 平台，公开个案显示玩家账号和开发者资产均面临风险。治理的抓手是三件事：会话绑定与关键操作再认证、按账号可信度给指标打折（同时把 agent 产生的互动和人类互动分开统计）、agent 的身份与授权分道治理 [推测]。
+2025–2026 年，fraud 与 bot 行业有三个结构性变化。**第一，诈骗变成一个有上下游的产业。** 东南亚强迫劳动园区负责“生产”，Telegram 担保市场和稳定币负责“清算”，代理 IP、SIM 和账号农场负责“分发”。美国 2025 年报告的网络犯罪损失约 209 亿美元，其中加密投资诈骗约 72 亿美元。投资诈骗大类共约 86.5 亿美元，居正式分类首位 [1]。**第二，执法从抓人转向打基础设施。** 2025-10 太子集团一案中，美方就已由美国政府控制的比特币提起 DOJ 当时规模最大的民事没收诉讼（127,271 BTC，起诉时约 150 亿美元）；2026 年制裁对象扩展到给园区拉网线的老挝电信商和看守园区的安保公司 [5][6][7]。**第三，自动化流量要分成“恶意 bot”和“agent”两类来看。** “自动化已超过一半流量”不等于“恶意流量过半”。在 Imperva/Thales 样本中，2025 年自动化占全部观察流量约 53%，厂商判定的恶意自动化占全部观察流量约 40%。该厂商另报，可识别的合法 AI 自动化约占其样本会话流量的 2%，其中包括爬虫 [30][31]。恶意 bot 开始冒充 agent，正规 agent 也会被劫持或越界使用。防御的重点因此不是“拦掉所有自动化”，而是按**身份、授权、意图、行为**分道处理：让授权 agent 走专用通道，对滥用 agent 收紧权限，对恶意 bot 直接阻断 [推测]。对 Roblox 这样的 UGC 平台，公开个案显示玩家账号和开发者资产均面临风险。治理的抓手是三件事：会话绑定与关键操作再认证、按账号可信度给指标打折（同时把 agent 产生的互动和人类互动分开统计）、agent 的身份与授权分道治理 [推测]。
 
 ### 1. 现状与威胁
 
@@ -50,34 +50,35 @@
 |---|---|---|---|---|---|
 | ① 良性自动化 | 自我声明、遵守站点规则的非交易型自动化 | 搜索爬虫、监控探针、已备案的合作方集成 | 已声明，通常可验证（反向 DNS、IP 段、签名） | 站点默许或明确允许（robots.txt、API 协议） | 读取为主，频率可预期 |
 | ② 合法 / 授权 agent | 代表**一个真实用户或企业**、在其授权范围内办事的 AI agent | 用户让助手查页面、比价、下单；用户在 Studio 里让 AI 助手搭场景；经签名的支付 agent（Visa TAP、Mastercard Agent Pay）[14] | 可验证身份（例如 Web Bot Auth 签名）[27] | 用户授权，最好还有平台授权（OAuth scope） | 任务明确，行为与授权一致 |
-| ③ 滥用 agent | **本身是 agent，但被用来越权、违规或作恶**，分三种 | a. **越界**：产品是正规的，但绕过站点规则，例如伪装 User-Agent、换出口绕开封锁 [28]；b. **被劫持**：正规 agent 被提示注入等恶意指令操纵 [11]；c. **被恶意部署**：攻击者用 agent 框架做撞库、批量注册、诈骗对话 | 可能真实，也可能伪造 | 超出或冒用授权 | 行为偏离声明的任务 |
+| ③ 滥用 agent | **本身是 agent，但被用来越权、违规或作恶**，分三种 | a. **越界**：产品是正规的，但绕过站点规则，例如 Cloudflare 指称的未声明抓取，Perplexity 对该指控有异议 [28]；b. **被劫持**：正规 agent 被提示注入等恶意指令操纵 [11]；c. **被恶意部署**：攻击者用 agent 框架做撞库、批量注册、诈骗对话 | 可能真实，也可能伪造 | 超出或冒用授权 | 行为偏离声明的任务 |
 | ④ 恶意 bot | **为不当获利或攻击专门打造**的自动化 | 撞库与账号接管、卡测、抢购倒卖、账号农场、刷访问 / 收藏 / 关注、外挂与自动刷资源、钓鱼私信群发 | 通常匿名或伪装（含伪装成 agent [10]） | 无 | 攻击或作弊 |
 
 三点说明：
 
 1. **分类单位是“会话或请求”，不是“工具”。** 同一套浏览器自动化（如 Playwright、无头 Chrome）可以属于②，也可以属于④。只看技术指纹分不出好坏，**要看身份、授权、意图、行为四个维度** [推测]。
-2. **②与③之间的边界正在被诉讼定义。** Amazon 起诉 Perplexity，认为其 Comet 浏览器的购物 agent “经用户许可、但未经 Amazon 授权”登录账号下单。地区法院 2026-03 发布了初步禁令；第九巡回法院 2026-08 撤销禁令，理由是 agent 受用户指挥，访问者是用户本人 [29] **[事实]**。案件仍在审理中，后续又有部分请求被驳回、部分保留 [29b] **[待核]**。也就是说，**“用户授权”能否压过“平台授权”，在美国法上还没有定论**。
+2. **Amazon 诉 Perplexity 涉及用户授权与平台访问权限。** 地区法院于 2026-03-09 签发初步禁令。第九巡回法院于 08-04 撤销禁令并发回续审。就当时的桌面 Comet 证据，法院认为是用户借助助手访问 Amazon，Amazon 难以证明 Perplexity 自身构成 CFAA/CDAFA 所涉的访问 [29]。地区法院 11-30 部分准许驳回动议，驳回依托桌面浏览器的联邦 CFAA 主张，保留 iOS 相关 CFAA 主张、加州 CDAFA 及干预合同关系主张，并解除证据开示暂停。被告 12-14 提交答辩，公开案卷截至 12-21 仍显示案件在继续 [29b] **[事实]**。
 3. **④正在冒充②。** DataDome 观测到，2026-02 至 07 伪装成 AI agent 的流量增长了 45% [10] **[待核]**。只要“自称是 agent”就能放行，恶意 bot 就会大量换上这件外衣。所以身份必须**可验证**，不能只靠 User-Agent 自报。
 
 ##### 1.3.2 统计拆解：“51% / 37%”到底在说什么
 
 | 来源与数字 | 厂商口径下 “bot” 指什么 | 对应本报告的哪一类 | 怎么读 |
 |---|---|---|---|
-| **Imperva《2025 Bad Bot Report》（2024 年数据）：自动化占全部 web 流量 51%，其中 “bad bot” 37%** | “bot” = 所有自动化；“bad bot” = Imperva 按行为判定有恶意的自动化；“good bot” = 搜索爬虫、监控等 | 51% ≈ ①+②+③+④ 全部；37% ≈ ④ + 大部分③；剩下约 14% ≈ ① + 已识别的② | 37% 是**厂商判定的恶意自动化**。未签名、行为激进的正规 agent 也可能被算进去 [30] **[待核]** |
-| **Imperva《2026 Bad Bot Report》（2025 年数据）：自动化 53% = bad 40% + good 13%；人类 47%** | 同上 | 同上 | 恶意部分继续上升（32% → 37% → 40%），良性部分下降（17.5% → 13%）[30] **[待核]** |
-| **Thales 研究：合法 AI 自动化（厂商原文 legitimate AI bots）只占会话流量的约 2%，其中 85% 是 AI 爬虫、15% 是 AI 按需抓取** | 已识别的合法 AI 流量 | ①（AI 训练爬虫）+ ②（用户触发的抓取） | **真正“替用户办事”的合法 agent，目前只是很小一块**，但增长最快 [31] **[待核]** |
-| **Cloudflare Radar 2026：HTML 请求中约 60% 来自 bot；稳定站点上人类请求增长 27%，自动化请求增长 94%** | “bot” = 所有自动化，**不含恶意判断** | ①+②+③+④ | 不能读成“60% 是恶意流量”。在已验证 bot 中，搜索爬虫约占 19%，AI 训练爬虫约占 18%；Q4 AI agent 请求里 Claude 约占 50% [32] **[事实]**（Cloudflare 自有网络口径） |
+| **Imperva《2024 Bad Bot Report》（2023 年数据）：自动化 49.6%，恶意 32.0%，良性 17.6%，人类 50.4%** | 厂商观察到的流量构成 | 未按本文四类拆分 | 采用当年报告公布值 [30] **[厂商样本]** |
+| **Imperva《2025 Bad Bot Report》（2024 年数据）：自动化 51%，恶意 37%，良性 14%，人类 49%** | 37% 和 14% 的分母均为厂商观察到的全部流量 | 未按本文四类拆分 | 37% 是厂商判定为恶意的自动化占全部观察流量的比例 [30] **[厂商样本]** |
+| **Thales《2026 Bad Bot Report》（2025 年数据）：自动化约 53%，恶意 40%，良性 13%，人类 47%** | 同上 | 未按本文四类拆分 | 2023–2025 年，厂商判定的恶意自动化占比分别为 32%、37%、40% [30] **[厂商样本]** |
+| **Imperva/Thales：可识别的合法 AI 自动化约占样本总会话流量的 2%** | 2026 年报另列 2025 年可识别 AI 流量的构成，85% 为 AI 爬虫、15% 为按需抓取程序 | 爬虫和按需抓取与 ①、② 有重合 | 该口径无法单独估算获得用户授权的 agent 或其增速 [31] **[厂商样本]** |
+| **Cloudflare Radar 2026：HTML 请求中约 60% 来自自动化。在流量稳定的站点，人类请求增长 27%，自动化请求增长 94%** | 60% 观察 HTML。两项增速覆盖稳定站点的所有内容类型 | 未按本文四类拆分 | 2026 年 11 月，搜索爬虫和 AI 训练爬虫分别占已验证自动化请求的 19% 和 18%。报告所覆盖的第四季度，Claude 平均占 AI agent 请求的约 50% [32] **[厂商样本]** |
 | **DataDome 2026：“bad bot” +124%** | 恶意自动化 | ④（+部分③） | 只代表 DataDome 客户站点 [10] **[待核]** |
-| **DataDome 2026：打到登录页的 “AI bot” 请求 1 月→6 月约 8.4 倍** | **AI 自动化整体，包含合法 agent** | ②+③+④ 混合 | **不能直接读成“攻击涨了 8 倍”**；只说明 agent 正在进入登录等敏感环节 [10] **[待核]** |
-| **HUMAN 2026：agentic 流量同比 +7,851%（2025 年，基数很小）** | agent 流量整体，中性 | ②+③ | 说明增速，不说明恶意比例 [33] **[待核]**（二手转述） |
-| **Akamai 2026：47.9% 的 AI bot 流量落在电商行业（2025-07 至 12），其中七成以上来自训练爬虫** | AI 自动化整体 | ①为主 | 主要是抓商品和价格数据，不等于欺诈 [34] **[待核]** |
-| **Sumsub 2026：53% 的受访企业发现或怀疑过 agent 相关欺诈；遭遇者中 49% 是正规 agent 被恶意指令操纵** | 问卷，含“怀疑” | ③b（被劫持）为主 | 说明“好 agent 变坏”已经是现实问题 [11] **[待核]** |
+| **DataDome 2026：客户站点登录页的 AI bot 月请求量由 1 月的 1,190 万升至 6 月的 9,970 万，约为 8.4 倍** | 包含可能合法的 AI 自动化活动 | 未按本文四类拆分 | 这是请求量变化，来源未给出其中的攻击占比 [10] **[厂商样本]** |
+| **HUMAN 2026：其客户样本中，2025 年 AI agent 和 agentic browser 流量同比增长 7,851%** | 厂商识别的 AI agent 及 agentic browser 流量 | 未公布授权与滥用拆分 | 按低基数计算的同比增速 [33] **[厂商样本]** |
+| **Akamai 2026：2025 年 7–12 月，商业行业占 Akamai 网络观察到的 AI bot 流量 47.9%** | 47.9% 的分母是该网络的全部 AI bot 流量。训练爬虫占商业行业 AI bot 检测触发事件的 70% 以上 | 未按本文四类拆分 | 两个比例使用不同的统计范围 [34] **[厂商样本]** |
+| **Sumsub 2026：53% 的受访企业发现或怀疑过 agent 相关欺诈。遭遇者中 49% 表示遇到正常 agent 被恶意指令操纵** | 企业问卷，包含疑似事件 | 后一项与 ③b 相关 | 这是受访企业占比 [11] **[厂商样本]** |
 
 **拆解结论 [推测]：**
 
-- **“自动化过半”不等于“恶意过半”。** 按 Imperva 口径，恶意部分约占全部流量的 37–40%。这个数字可能被高估：未签名的合法 agent 会被算进 bad bot。它也可能被低估：伪装得好的 bot 会被算成人类。
-- **合法 agent 目前只占约 2% 的会话，却是增长最快的一类。** 今后两三年的主要误伤风险，就落在这一类上。
-- **没有一家厂商直接统计“③滥用 agent”。** 它分散在 bad bot、“AI bot”和问卷数据里，是目前口径上最大的盲区。
+- **Imperva 样本的自动化和恶意自动化都以全部观察流量为分母。** 2024–2025 年厂商判定为恶意的比例为 37–40%。分类可能有漏报或误报，目前引用资料没有给出误差幅度。
+- **约 2% 是 Imperva 样本中的可识别合法 AI 自动化会话流量。** 授权 agent 的规模与误伤风险需要单独测量。
+- **本表所引数据没有可直接量化“③滥用 agent”在总流量中占比的指标。**
 - **各家数字口径不同（请求 / 会话 / 客户站点 / 全网），不能相互比较或相加**，只能看方向。
 
 ##### 1.3.3 其他身份与欺诈数据（沿用）
@@ -194,7 +195,7 @@ Sumsub 样本中，身份欺诈率在下降，确认欺诈的复杂度指数却�
 | 2 | **指标完整性**：在发现排序、推荐和 Creator Store 排名里，对低可信账号贡献的访问、收藏、关注打折；**把 agent 产生的互动（例如 AI 助手检索、插入资产）和人类互动分开计数**，避免合法 agent 推高热度；向创作者公开刷量处置的透明度报告 | 社区报告提示刷量风险。它影响 Creator Store 或 AI 助手检索的程度仍待验证（参见 v2 线四） | 高 |
 | 3 | **账号转售市场治理**：持续年龄保障，检测设备和行为突变，物品和 Robux 交易做风控（防洗钱），监测二级市场 | 已验证账号转售 [24]、61 万账号盗卖 [17b] | 高 |
 | 4 | **站外诱饵情报**：监测针对 Roblox API 的恶意包（PyPI/npm）、假外挂和 Discord 招聘诱饵；与包管理平台和 Discord 建立下架通道 | MAL-2026-2512、`robase` [17][23] | 中高 |
-| 5 | **Agent 分道治理（不是一刀切拦截）**：Open Cloud、Studio MCP 等接口为授权 agent 提供专用通道，要求可验证身份（参照 Web Bot Auth）、按 scope 授权、能一键撤销；交易、资产转让、改安全设置等高风险动作要求真人确认；未签名的自动化走只读、低配额通道；对冒充 agent 的恶意 bot 直接阻断（见 §2.3） | 合法 agent 只占约 2% 的会话，但增长最快 [31]；只有 12% 的企业能暂停 agent [11]；冒充 agent 的流量在增长 [10] | 高 |
+| 5 | **Agent 分道治理（不是一刀切拦截）**：Open Cloud、Studio MCP 等接口为授权 agent 提供专用通道，要求可验证身份（参照 Web Bot Auth）、按 scope 授权、能一键撤销；交易、资产转让、改安全设置等高风险动作要求真人确认；未签名的自动化走只读、低配额通道；对冒充 agent 的恶意 bot 直接阻断（见 §2.3） | Imperva 的约 2% 涵盖爬虫等可识别的合法 AI 自动化，授权 agent 的占比仍待测量 [31]；只有 12% 的企业能暂停 agent [11]；冒充 agent 的流量在增长 [10] | 高 |
 | 6 | **注册风控升级**：识别住宅代理和园区代理出口，做设备与行为一致性校验，用图谱发现账号农场 | 园区用代理获得美国 IP 注册账号 [6] | 中 |
 | 7 | **合规映射**：跟踪欧盟 PSR“通知后未下架”的责任、英国欺诈广告准则（需先确认平台是否属于 Category 1）、澳大利亚 SPF 的服务范围与数字平台义务；建立欺诈内容通知与下架的 SLA 和留痕 | 平台开始进入赔付链 [15][16][19] | 中 |
 | 8 | **面向未成年人的防钓鱼**：默认启用 passkey，在站内提示“官方绝不会索要验证码”，钓鱼域名快速下架 | 钓鱼页会实时索要 2FA [26] | 中 |
@@ -218,7 +219,7 @@ Sumsub 样本中，身份欺诈率在下降，确认欺诈的复杂度指数却�
   - 欧盟 PSR 在官方公报上的发布与生效日期；
   - 澳大利亚 SPF 数字平台准则定稿；
   - DataDome 和 Sumsub 下一年报告中 agent 相关指标的变化，以及是否有厂商开始单独统计“滥用 agent”；
-  - Imperva 下一版报告中“合法 AI 流量”占比能否从约 2% 明显上升；
+  - Imperva 下一版报告中“可识别的合法 AI 自动化”在样本会话流量中的占比能否从约 2% 明显上升；
   - IETF Web Bot Auth 草案的进展和主流 agent 厂商的签名覆盖率；
   - Amazon 诉 Perplexity 的后续裁决；
   - Roblox 是否公布刷量和盗号的治理数据，以及开发者资产被盗后的恢复时效。
@@ -266,16 +267,16 @@ Sumsub 样本中，身份欺诈率在下降，确认欺诈的复杂度指数却�
 24. Daily Dot — Age-verified Roblox accounts on eBay (2026-01) https://www.dailydot.com/news/age-verified-roblox-accounts-ebay/ ；9to5Mac (2026-01-14) https://9to5mac.com/2026/01/14/act-surprised-roblox-ai-powered-age-verification-doesnt-protect-kids/
 25. Roblox DevForum（社区）— Addressing botted followers, favorites, and stats across the platform (2026-08-10) https://devforum.roblox.com/t/addressing-botted-followers-favorites-and-stats-across-the-platform/4801409
 26. TELUS Wise — Gaming phishing scams (2026-09-03, 引 NordVPN 数据) https://www.telus.com/en/wise/resources/content/article/gaming-phishing-scams ；Digital Trends https://www.digitaltrends.com/gaming/scammers-are-going-after-young-roblox-players-and-their-robux/
-27. IETF — HTTP Message Signatures for Bots（draft-ietf-webbotauth-httpsig-protocol） https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/
+27. IETF — HTTP Message Signatures for automated traffic（工作组 Internet-Draft） https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/
    - 27b. Cloudflare — The age of agents: cryptographically recognizing agent traffic（signed agents，2025-08-28） https://blog.cloudflare.com/signed-agents/
-28. Cloudflare — Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives（2025-08-04，Cloudflare 单方指控，Perplexity 有异议） https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/
-29. Engadget — Perplexity has successfully overturned Amazon's injunction on its AI shopping bot（2026-08-04，第九巡回法院） https://www.engadget.com/2230471/ ；GeekWire — Judge blocks Perplexity's AI bot from shopping on Amazon（2026-03-10） https://www.geekwire.com/2026/03/10/judge-blocks-perplexitys-ai-bot-from-shopping-on-amazon-in-early-test-of-agentic-commerce/
-   - 29b. eWeek — Amazon vs. Perplexity: Why the Comet iOS claim survived（2026-12） https://www.eweek.com/news/amazon-perplexity-comet-ios-cfaa-ruling/
-30. Imperva (Thales) — Bad Bot Report 2026（2025 年数据；含 2023–2025 年人类、good bot、bad bot 占比） https://www.imperva.com/bad-bot-report/ ；Bad Bot Report 2026: Bots in the Agentic Age https://www.imperva.com/blog/bad-bot-report-2026-bots-agentic-age/
-31. Imperva — AI Bot Traffic: Which Bots to Allow or Block（合法 AI bot 约占会话流量 2%） https://www.imperva.com/blog/ai-bot-traffic-which-bots-to-trust/
+28. Cloudflare — Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives（2025-08-04，Cloudflare 单方指控，Perplexity 有异议） https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/ ；Perplexity 对指控的回应（ITPro） https://www.itpro.com/security/privacy/perplexity-hits-back-at-cloudflare-amid-claims-of-website-stealth-crawling-to-dodge-ai-blocks
+29. 美国加州北区联邦地区法院 — 初步禁令（2026-03-09） https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_25-cv-09514/pdf/USCOURTS-cand-3_25-cv-09514-0.pdf ；第九巡回法院 — 26-1444（2026-08-04） https://cdn.ca9.uscourts.gov/datastore/opinions/2026/08/04/26-1444.pdf
+   - 29b. 美国加州北区联邦地区法院 — ECF 142（2026-11-30） https://www.courthousenews.com/wp-content/uploads/2026/11/j-maxine-chesney-order.pdf ；公开案卷索引 https://casemagic.ai/case/cand/3-25-cv-09514
+30. Imperva — 2024 Bad Bot Report，第 6 页 https://portal.climbcs.eu/content/climb-wp/content/vendor-page/imperva/Imperva-2024-Bad-Bot-Report.pdf#page=6 ；2025 Bad Bot Report，第 5 页 https://www.imperva.com/resources/lp/2025-Bad-Bot-Report.pdf ；Thales — 2026 Bad Bot Report，第 7 页 https://irp.cdn-website.com/711a67a7/files/uploaded/2026-Thales-Bad-Bot-Report.pdf#page=7
+31. Imperva — AI Bot Traffic: Which Bots to Allow or Block（可识别的合法 AI 自动化约占样本会话流量的 2%） https://www.imperva.com/blog/ai-bot-traffic-which-bots-to-trust/ ；2026 Bad Bot Report，第 14 页 https://irp.cdn-website.com/711a67a7/files/uploaded/2026-Thales-Bad-Bot-Report.pdf#page=14
 32. Cloudflare — A year in milliseconds: 2026 Radar Year in Review（2026-12-16） https://blog.cloudflare.com/radar-2026-year-in-review/
-33. HUMAN Security — 2026 State of AI Traffic & Cyberthreat Benchmark Report（2026-03-26） https://www.humansecurity.com/learn/resources/2026-state-ai-traffic-cyberthreat-benchmarks/ ；MediaPost 转述 https://www.mediapost.com/publications/article/413860/human-traffic-slows-automation-grows-8-times-fast.html
-34. Akamai — Commerce becomes the epicenter for AI bot attacks and agentic fraud in 2026（SOTI，2026-07-15） https://www.akamai.com/newsroom/press-release/akamai-research-commerce-becomes-the-epicenter-for-ai-bot-attacks-and-agentic-fraud-in-2026
+33. HUMAN Security — 2026 State of AI Traffic & Cyberthreat Benchmark Report https://www.humansecurity.com/learn/resources/2026-state-of-ai-traffic-cyberthreat-benchmarks/
+34. Akamai — Commerce becomes the epicenter for AI bot attacks and agentic fraud in 2026（SOTI，2026-07-15） https://www.akamai.com/newsroom/press-release/akamai-research-commerce-becomes-the-epicenter-for-ai-bot-attacks-and-agentic-fraud-in-2026 ；Akamai 后续说明 https://www.akamai.com/blog/ai/silent-agents-are-already-on-your-site
 
 ---
 v4 · 线三深度版 · 2026-12-21（v3：2026-12-17）· Field Researcher。本报告只用公开信息，不构成法律意见。厂商数据只说明趋势方向。
